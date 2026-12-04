@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Iberoal Pro – Propuestas A · B · C</title>
+<style>{{FONTS}}</style>
+<style>{{CSS}}</style>
+<style>
+body{font-family:Montserrat,system-ui,sans-serif}
+.jf{font-family:'Josefin Sans',sans-serif}
+.v{display:none}.v.on{display:block}
+.leader{flex:1;border-bottom:1px dotted #c9bfa8;margin:0 .5rem;transform:translateY(-4px)}
+</style>
+</head>
+<body class="bg-neutral-200">
+
+<!-- Switcher for comparing proposals -->
+<div class="sticky top-0 z-50 bg-neutral-900 text-white text-sm">
+  <div class="max-w-6xl mx-auto px-6 h-11 flex items-center gap-2">
+    <span class="opacity-60 mr-2">Propuesta:</span>
+    <button data-v="a" class="sw px-3 py-1 rounded">A · Tienda cálida</button>
+    <button data-v="b" class="sw px-3 py-1 rounded">B · Negro y oro</button>
+    <button data-v="c" class="sw px-3 py-1 rounded">C · Charcutería</button>
+  </div>
+</div>
+
+<!-- ================= A · Tienda cálida: continuity with iberoal.ch (cream, amber button, gold kicker) ================= -->
+<div id="pa" class="v bg-[#F7F2E7] text-[#212529] min-h-screen">
+  <header class="bg-white border-b border-[#E9E1CF]">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center gap-6">
+      <img src="{{LOGO}}" alt="Iberoal Pro" class="h-12">
+      <nav class="hidden lg:flex gap-5 text-sm font-semibold whitespace-nowrap">
+        <a class="border-b-2 border-[#FDBB25] pb-1">Start</a>
+        <a class="text-neutral-500">Sortiment ▾</a>
+        <a class="text-neutral-500">Nachbestellung <span class="ml-0.5 text-[10px] bg-[#A17001] text-white rounded-full px-1.5">1</span></a>
+        <a class="text-neutral-500">Meine Bestellungen</a>
+        <a class="text-neutral-500">Konto</a>
+      </nav>
+      <input class="flex-1 border border-[#DDD5C3] rounded-md px-4 py-2.5 text-sm" placeholder="Produkt, Artikelnummer oder EAN suchen">
+      <button class="bg-[#FDBB25] hover:bg-[#F2AE12] rounded-md px-4 py-2.5 text-sm font-bold whitespace-nowrap">Bestellung · 3 Kt. · CHF 125.34</button>
+    </div>
+  </header>
+  <div class="bg-[#2B2620] text-white/90">
+    <div class="max-w-6xl mx-auto px-6 h-10 flex items-center gap-6 text-xs">
+      <span class="flex items-center gap-2"><svg class="w-4 h-4 text-[#FDBB25] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Bestellen bis <b class="text-[#FDBB25]">9:00</b> → Abholung heute in Dübendorf</span>
+      <span class="w-px h-4 bg-white/20"></span>
+      <span class="flex items-center gap-2"><svg class="w-4 h-4 text-[#FDBB25] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg>Verkauf nur in Kartons</span>
+      <span class="w-px h-4 bg-white/20"></span>
+      <span class="flex items-center gap-2"><svg class="w-4 h-4 text-[#FDBB25] shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h7"/></svg>Preise exkl. MWST</span>
+      <span class="ml-auto shrink-0 rounded-full bg-[#FDBB25] text-[#212529] font-bold px-2.5 py-0.5" title="Bestellungen werden nicht gesendet">Demo</span>
+    </div>
+  </div>
+  <div class="h-6"></div>
+  <main class="max-w-6xl mx-auto px-6 pb-12 space-y-10">
+    <section class="bg-white rounded-xl shadow-sm grid md:grid-cols-[1fr_340px] overflow-hidden">
+      <div class="p-8">
+        <p class="jf text-xs font-bold tracking-[.2em] uppercase text-[#A17001]">Automatische Nachbestellung</p>
+        <h1 class="jf text-4xl font-semibold mt-3 leading-tight">Ihr Vorschlag für<br>Samstag, 5. Dezember</h1>
+        <p class="text-neutral-600 mt-3">Berechnet aus Ihren Verkäufen der letzten 4 Wochen.</p>
+        <div class="flex gap-10 mt-6">
+          <div><p class="text-xs text-neutral-500">Produkte</p><p class="jf text-2xl font-bold">8</p></div>
+          <div><p class="text-xs text-neutral-500">Kartons</p><p class="jf text-2xl font-bold">14</p></div>
+          <div><p class="text-xs text-neutral-500">Total exkl. MWST</p><p class="jf text-2xl font-bold">CHF 812.40</p></div>
+        </div>
+        <div class="flex gap-3 mt-7">
+          <button class="bg-[#FDBB25] hover:bg-[#F2AE12] font-bold rounded-md px-6 py-3">Alles bestellen</button>
+          <button class="border border-[#A17001] text-[#A17001] font-semibold rounded-md px-6 py-3">Vorschlag prüfen</button>
+        </div>
+      </div>
+      <div class="bg-[#FBF7EE] border-l border-[#EFE6D2] p-6 grid grid-cols-3 gap-3 content-center">
+        <img src="{{P2820}}" class="rounded-lg bg-white aspect-square object-contain p-1"><img src="{{P2895}}" class="rounded-lg bg-white aspect-square object-contain p-1"><img src="{{P2902}}" class="rounded-lg bg-white aspect-square object-contain p-1">
+        <img src="{{P2859}}" class="rounded-lg bg-white aspect-square object-contain p-1"><img src="{{P2450}}" class="rounded-lg bg-white aspect-square object-contain p-1">
+        <div class="rounded-lg border border-dashed border-[#D9CBA8] grid place-items-center text-sm text-[#A17001] font-semibold">+3</div>
+      </div>
+    </section>
+    <section>
+      <div class="flex items-end justify-between mb-4"><h2 class="jf text-2xl font-semibold">Häufig bestellt</h2><a class="text-sm font-semibold text-[#A17001] underline">Alle anzeigen</a></div>
+      <div class="grid md:grid-cols-3 gap-4">
+        <!-- card -->
+        <article class="bg-white rounded-xl p-4 flex gap-4">
+          <img src="{{P2820}}" class="w-24 h-28 object-contain">
+          <div class="flex-1 flex flex-col">
+            <p class="font-semibold leading-snug">Fischbrühe Gallina Blanca 1 L</p>
+            <p class="text-xs text-neutral-500 mt-1">Karton à 12 · zuletzt 4 Kt.</p>
+            <p class="mt-auto"><span class="jf text-xl font-bold">CHF 51.48</span> <span class="text-xs text-neutral-500">/ Kt.</span></p>
+            <div class="flex items-center mt-2 bg-[#FDBB25] rounded-md w-max font-bold"><button class="w-9 h-9">−</button><span class="w-6 text-center">2</span><button class="w-9 h-9">+</button></div>
+          </div>
+        </article>
+        <article class="bg-white rounded-xl p-4 flex gap-4">
+          <img src="{{P2859}}" class="w-24 h-28 object-contain">
+          <div class="flex-1 flex flex-col">
+            <p class="font-semibold leading-snug">Tiefe emaillierte Pfanne 36 cm</p>
+            <p class="text-xs text-neutral-500 mt-1">Karton à 2 · zuletzt 3 Kt.</p>
+            <p class="mt-auto"><span class="jf text-xl font-bold">CHF 32.94</span> <span class="text-xs text-neutral-500">/ Kt.</span></p>
+            <button class="mt-2 border border-[#212529] rounded-md h-9 px-4 text-sm font-bold w-max">+ Karton</button>
+          </div>
+        </article>
+        <article class="bg-white rounded-xl p-4 flex gap-4">
+          <img src="{{P2902}}" class="w-24 h-28 object-contain">
+          <div class="flex-1 flex flex-col">
+            <p class="font-semibold leading-snug">Gefrusitos Grefutubo 95 g</p>
+            <p class="text-xs text-neutral-500 mt-1">Karton à 12 · zuletzt 2 Kt.</p>
+            <p class="mt-auto"><span class="jf text-xl font-bold">CHF 40.92</span> <span class="text-xs text-neutral-500">/ Kt.</span></p>
+            <button class="mt-2 border border-[#212529] rounded-md h-9 px-4 text-sm font-bold w-max">+ Karton</button>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section>
+      <h2 class="jf text-2xl font-semibold mb-4">Sortiment</h2>
+      <div class="grid grid-cols-3 md:grid-cols-6 gap-3 text-center">
+        <a class="bg-white rounded-xl p-3"><img src="{{P2829}}" class="h-16 mx-auto object-contain"><p class="text-sm font-semibold mt-2">Weihnachten</p></a>
+        <a class="bg-white rounded-xl p-3"><img src="{{P2450}}" class="h-16 mx-auto object-contain"><p class="text-sm font-semibold mt-2">Vorrat</p></a>
+        <a class="bg-white rounded-xl p-3"><img src="{{P2895}}" class="h-16 mx-auto object-contain"><p class="text-sm font-semibold mt-2">Schinken & Käse</p></a>
+        <a class="bg-white rounded-xl p-3"><img src="{{P2902}}" class="h-16 mx-auto object-contain"><p class="text-sm font-semibold mt-2">Süsses</p></a>
+        <a class="bg-white rounded-xl p-3"><img src="{{P2859}}" class="h-16 mx-auto object-contain"><p class="text-sm font-semibold mt-2">Haushalt</p></a>
+        <a class="bg-white rounded-xl p-3"><img src="{{P2820}}" class="h-16 mx-auto object-contain"><p class="text-sm font-semibold mt-2">Zum Kochen</p></a>
+      </div>
+    </section>
+  </main>
+<footer class="bg-white border-t border-[#E9E1CF]"><div class="max-w-6xl mx-auto px-6 py-10 grid grid-cols-2 md:grid-cols-[1.3fr_1fr_1fr_1fr_1fr] gap-8 text-sm"><div><img src="{{LOGO}}" class="h-12"><p class="text-xs text-neutral-500 mt-3">Spanische Spezialitäten für Gastronomie und Handel.</p></div><div><p class="jf font-semibold uppercase tracking-wider text-xs text-[#A17001] mb-3">Bestellen</p><ul class="space-y-2 text-neutral-600"><li>Sortiment</li><li>Nachbestellung</li><li>Meine Bestellungen</li><li>Rechnungen</li></ul></div>
+      <div><p class="jf font-semibold uppercase tracking-wider text-xs text-[#A17001] mb-3">Abholung</p><ul class="space-y-2 text-neutral-600"><li>Iberoal GmbH</li><li>Zukunftstrasse 5</li><li>8600 Dübendorf</li><li>Bestellung bis 9:00 → gleicher Tag</li></ul></div>
+      <div><p class="jf font-semibold uppercase tracking-wider text-xs text-[#A17001] mb-3">Kontakt</p><ul class="space-y-2 text-neutral-600"><li>WhatsApp +41 78 405 06 59</li><li>info@iberoal.ch</li><li>Kundenkonto & Zugang</li></ul></div>
+      <div><p class="jf font-semibold uppercase tracking-wider text-xs text-[#A17001] mb-3">Iberoal</p><ul class="space-y-2 text-neutral-600"><li>Zum Laden (iberoal.ch)</li><li>Lieferbedingungen</li><li>AGB · Datenschutz</li><li>Deutsch · Español</li></ul></div></div><div class="border-t border-[#E9E1CF] text-center text-xs text-neutral-500 py-4">© 2026 Iberoal GmbH · Alle Preise exkl. MWST</div></footer>
+</div>
+
+<!-- ================= B · Negro y oro: black header + hero, gold accents, white body ================= -->
+<div id="pb" class="v bg-[#F5F3EF] text-[#141414] min-h-screen">
+  <header class="bg-[#111] text-white">
+    <div class="max-w-6xl mx-auto px-6 h-20 flex items-center gap-8">
+      <img src="{{LOGO}}" alt="Iberoal Pro" class="h-12 [filter:invert(1)_hue-rotate(180deg)]">
+      <nav class="hidden lg:flex gap-5 text-sm whitespace-nowrap">
+        <a class="text-[#E0B23C] font-semibold">Start</a><a class="text-white/70">Sortiment ▾</a><a class="text-white/70">Nachbestellung</a><a class="text-white/70">Bestellungen</a><a class="text-white/70">Konto</a>
+      </nav>
+      <input class="flex-1 bg-white/10 border border-white/15 rounded-full px-5 py-2.5 text-sm placeholder-white/50 text-white" placeholder="Produkt, Artikelnummer oder EAN">
+      <button class="flex items-center gap-3 text-sm"><span class="w-9 h-9 rounded-full border border-[#E0B23C] text-[#E0B23C] grid place-items-center font-bold">3</span><span class="text-left leading-tight"><span class="block text-white/60 text-xs">Bestellung</span>CHF 125.34</span></button>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-6 py-2 flex gap-6 text-xs text-white/60">
+        <span>Bestellen bis <b class="text-[#E0B23C]">9:00</b> – Abholung heute in Dübendorf</span><span>Nur in Kartons</span><span>Preise exkl. MWST</span><span class="ml-auto text-[#FDBB25]">Demo-Modus</span>
+      </div>
+    </div>
+  </header>
+  <section class="bg-[#111] text-white pb-14">
+    <div class="max-w-6xl mx-auto px-6 pt-10 grid md:grid-cols-[1fr_auto] gap-10 items-end">
+      <div>
+        <p class="jf text-xs tracking-[.3em] uppercase text-[#E0B23C]">— Automatische Nachbestellung</p>
+        <h1 class="jf text-5xl font-semibold mt-4 leading-[1.05]">Samstag, 5. Dezember.<br><span class="text-[#E0B23C]">Ihr Vorschlag ist bereit.</span></h1>
+        <p class="text-white/60 mt-4">8 Produkte · 14 Kartons · aus Ihren Verkäufen berechnet</p>
+      </div>
+      <div class="text-right">
+        <p class="text-white/50 text-xs uppercase tracking-widest">Total exkl. MWST</p>
+        <p class="jf text-5xl font-bold text-[#E0B23C]">CHF 812.40</p>
+        <div class="flex gap-3 mt-5 justify-end">
+          <button class="border border-white/30 rounded-full px-6 py-3 text-sm font-semibold">Prüfen</button>
+          <button class="bg-[#E0B23C] text-[#111] rounded-full px-7 py-3 text-sm font-bold">Alles bestellen</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <main class="max-w-6xl mx-auto px-6 -mt-8 pb-12 space-y-10">
+    <section class="bg-white rounded-2xl shadow-lg p-6">
+      <div class="flex items-end justify-between mb-2"><h2 class="jf text-2xl font-semibold">Häufig bestellt</h2><a class="text-sm font-semibold border-b border-[#A17001] text-[#A17001]">Alle anzeigen</a></div>
+      <div class="divide-y divide-neutral-200">
+        <div class="flex items-center gap-5 py-4"><img src="{{P2820}}" class="w-14 h-16 object-contain"><div class="flex-1"><p class="font-semibold">Fischbrühe nach Hausmacherart Gallina Blanca 1 L</p><p class="text-xs text-neutral-500">Art. 1001 · Karton à 12 · zuletzt 4 Kartons am 28.11.</p></div><div class="text-right w-28"><p class="jf text-lg font-bold">CHF 51.48</p><p class="text-xs text-neutral-500">4.29 / Stk.</p></div><div class="flex items-center bg-[#111] text-white rounded-full font-bold"><button class="w-10 h-10">−</button><span class="w-6 text-center text-[#E0B23C]">2</span><button class="w-10 h-10">+</button></div></div>
+        <div class="flex items-center gap-5 py-4"><img src="{{P2859}}" class="w-14 h-16 object-contain"><div class="flex-1"><p class="font-semibold">Tiefe emaillierte Pfanne 36 cm</p><p class="text-xs text-neutral-500">Art. 1025 · Karton à 2 · zuletzt 3 Kartons am 21.11.</p></div><div class="text-right w-28"><p class="jf text-lg font-bold">CHF 32.94</p><p class="text-xs text-neutral-500">16.47 / Stk.</p></div><button class="border-2 border-[#111] rounded-full h-10 w-[104px] text-sm font-bold">+ Karton</button></div>
+        <div class="flex items-center gap-5 py-4"><img src="{{P2902}}" class="w-14 h-16 object-contain"><div class="flex-1"><p class="font-semibold">Gefrusitos Grefutubo 95 g</p><p class="text-xs text-neutral-500">Art. 1059 · Karton à 12 · zuletzt 2 Kartons am 14.11.</p></div><div class="text-right w-28"><p class="jf text-lg font-bold">CHF 40.92</p><p class="text-xs text-neutral-500">3.41 / Stk.</p></div><button class="border-2 border-[#111] rounded-full h-10 w-[104px] text-sm font-bold">+ Karton</button></div>
+      </div>
+    </section>
+    <section>
+      <h2 class="jf text-2xl font-semibold mb-4">Sortiment</h2>
+      <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <a class="relative bg-[#111] text-white rounded-2xl p-5 h-32 overflow-hidden"><p class="jf text-xl font-semibold">Weihnachten</p><p class="text-xs text-[#E0B23C] mt-1">42 Produkte →</p><img src="{{P2829}}" class="absolute right-3 bottom-2 h-24 rounded-lg"></a>
+        <a class="relative bg-white rounded-2xl p-5 h-32 overflow-hidden"><p class="jf text-xl font-semibold">Schinken, Wurst & Käse</p><p class="text-xs text-[#A17001] mt-1">64 Produkte →</p><img src="{{P2895}}" class="absolute right-3 bottom-2 h-20"></a>
+        <a class="relative bg-white rounded-2xl p-5 h-32 overflow-hidden"><p class="jf text-xl font-semibold">Vorrat</p><p class="text-xs text-[#A17001] mt-1">118 Produkte →</p><img src="{{P2450}}" class="absolute right-3 bottom-2 h-20"></a>
+        <a class="relative bg-white rounded-2xl p-5 h-32 overflow-hidden"><p class="jf text-xl font-semibold">Süsses & Frühstück</p><p class="text-xs text-[#A17001] mt-1">57 Produkte →</p><img src="{{P2902}}" class="absolute right-3 bottom-2 h-20"></a>
+        <a class="relative bg-white rounded-2xl p-5 h-32 overflow-hidden"><p class="jf text-xl font-semibold">Zum Kochen</p><p class="text-xs text-[#A17001] mt-1">31 Produkte →</p><img src="{{P2820}}" class="absolute right-3 bottom-2 h-20"></a>
+        <a class="relative bg-white rounded-2xl p-5 h-32 overflow-hidden"><p class="jf text-xl font-semibold">Haushalt & Drogerie</p><p class="text-xs text-[#A17001] mt-1">23 Produkte →</p><img src="{{P2859}}" class="absolute right-3 bottom-2 h-16"></a>
+      </div>
+    </section>
+  </main>
+<footer class="bg-[#111] text-white"><div class="max-w-6xl mx-auto px-6 py-12 grid grid-cols-2 md:grid-cols-[1.3fr_1fr_1fr_1fr_1fr] gap-8 text-sm"><div><img src="{{LOGO}}" class="h-12 [filter:invert(1)_hue-rotate(180deg)]"><p class="text-xs text-white/50 mt-3">Spanische Spezialitäten für Gastronomie und Handel.</p></div><div><p class="jf font-semibold uppercase tracking-wider text-xs text-[#E0B23C] mb-3">Bestellen</p><ul class="space-y-2 text-white/70"><li>Sortiment</li><li>Nachbestellung</li><li>Meine Bestellungen</li><li>Rechnungen</li></ul></div>
+      <div><p class="jf font-semibold uppercase tracking-wider text-xs text-[#E0B23C] mb-3">Abholung</p><ul class="space-y-2 text-white/70"><li>Iberoal GmbH</li><li>Zukunftstrasse 5</li><li>8600 Dübendorf</li><li>Bestellung bis 9:00 → gleicher Tag</li></ul></div>
+      <div><p class="jf font-semibold uppercase tracking-wider text-xs text-[#E0B23C] mb-3">Kontakt</p><ul class="space-y-2 text-white/70"><li>WhatsApp +41 78 405 06 59</li><li>info@iberoal.ch</li><li>Kundenkonto & Zugang</li></ul></div>
+      <div><p class="jf font-semibold uppercase tracking-wider text-xs text-[#E0B23C] mb-3">Iberoal</p><ul class="space-y-2 text-white/70"><li>Zum Laden (iberoal.ch)</li><li>Lieferbedingungen</li><li>AGB · Datenschutz</li><li>Deutsch · Español</li></ul></div></div><div class="border-t border-white/10 text-center text-xs text-white/40 py-4">© 2026 Iberoal GmbH · Alle Preise exkl. MWST</div></footer>
+</div>
+
+<!-- ================= C · Charcutería: white, thin gold rules, price-list typography, black buttons ================= -->
+<div id="pc" class="v bg-white text-[#1a1a1a] min-h-screen">
+  <header class="max-w-6xl mx-auto px-6">
+    <div class="flex items-center justify-between py-4 text-xs border-b border-[#A17001]/40">
+      <span class="tracking-widest uppercase text-[#A17001]">Bestellen bis 9:00 · Abholung heute in Dübendorf</span>
+      <span class="text-neutral-500">Nur in Kartons · Preise exkl. MWST · <b class="text-[#A17001]">Demo</b></span>
+    </div>
+    <div class="grid grid-cols-[1fr_auto_1fr] items-center py-5">
+      <nav class="flex gap-6 jf text-sm uppercase tracking-[.15em]"><a class="border-b border-[#1a1a1a]">Start</a><a class="text-neutral-500">Nachbestellung</a><a class="text-neutral-500">Bestellungen</a></nav>
+      <img src="{{LOGO}}" alt="Iberoal Pro" class="h-16">
+      <div class="flex justify-end gap-4 items-center text-sm"><span class="text-neutral-500">Konto · Bar de prueba</span><button class="bg-[#1a1a1a] text-white px-4 py-2 jf uppercase tracking-wider text-xs">Bestellung (3) · CHF 125.34</button></div>
+    </div>
+    <nav class="flex justify-center gap-8 jf text-xs uppercase tracking-[.2em] border-t border-neutral-200 py-3"><a>Weihnachten</a><a>Vorrat</a><a>Schinken, Wurst & Käse</a><a>Süsses & Frühstück</a><a>Haushalt</a><a>Zum Kochen</a><a class="text-[#A17001]">Angebote</a></nav>
+    <input class="w-full border-y border-neutral-200 py-3 text-center text-sm outline-none" placeholder="Produkt, Artikelnummer oder EAN suchen">
+  </header>
+  <main class="max-w-6xl mx-auto px-6 py-10 space-y-14">
+    <section class="border border-[#A17001] p-1">
+      <div class="border border-[#A17001]/40 px-10 py-9 grid md:grid-cols-[1fr_1fr] gap-10 items-center">
+        <div>
+          <p class="jf text-xs uppercase tracking-[.3em] text-[#A17001]">Automatische Nachbestellung</p>
+          <h1 class="jf text-4xl font-semibold mt-3 leading-tight">Ihr Vorschlag für<br>Samstag, 5. Dezember</h1>
+          <p class="text-neutral-500 mt-3 text-sm">Berechnet aus Ihren Verkäufen der letzten 4 Wochen.</p>
+          <div class="flex gap-3 mt-6"><button class="bg-[#1a1a1a] text-white px-6 py-3 jf uppercase tracking-wider text-sm">Alles bestellen</button><button class="border border-[#1a1a1a] px-6 py-3 jf uppercase tracking-wider text-sm">Prüfen</button></div>
+        </div>
+        <ul class="text-sm space-y-2">
+          <li class="flex items-baseline"><span>Fischbrühe Gallina Blanca</span><span class="leader"></span><span class="font-semibold">4 Kt.</span></li>
+          <li class="flex items-baseline"><span>Ibérico-Schinken Altanza</span><span class="leader"></span><span class="font-semibold">3 Kt.</span></li>
+          <li class="flex items-baseline"><span>Gefrusitos Grefutubo</span><span class="leader"></span><span class="font-semibold">2 Kt.</span></li>
+          <li class="flex items-baseline"><span>Tiefe Pfanne 36 cm</span><span class="leader"></span><span class="font-semibold">2 Kt.</span></li>
+          <li class="flex items-baseline text-neutral-500"><span>+ 4 weitere</span><span class="leader"></span><span>3 Kt.</span></li>
+          <li class="flex items-baseline pt-3 mt-1 border-t border-[#A17001]/40"><span class="jf uppercase tracking-wider">Total · 14 Kartons</span><span class="leader"></span><span class="jf text-2xl font-bold text-[#A17001]">CHF 812.40</span></li>
+        </ul>
+      </div>
+    </section>
+    <section>
+      <div class="flex items-center gap-4 mb-6"><span class="h-px flex-1 bg-[#A17001]/40"></span><h2 class="jf text-xl uppercase tracking-[.25em]">Häufig bestellt</h2><span class="h-px flex-1 bg-[#A17001]/40"></span></div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <article class="text-center"><img src="{{P2820}}" class="h-40 mx-auto object-contain"><p class="font-semibold mt-3">Fischbrühe Gallina Blanca 1 L</p><p class="text-xs text-neutral-500">Karton à 12 · zuletzt 4 Kt.</p><p class="jf text-xl font-bold text-[#A17001] mt-2">CHF 51.48</p><div class="inline-flex items-center border border-[#1a1a1a] mt-3"><button class="w-10 h-10">−</button><span class="w-8 font-bold">2</span><button class="w-10 h-10">+</button></div></article>
+        <article class="text-center"><img src="{{P2895}}" class="h-40 mx-auto object-contain"><p class="font-semibold mt-3">Ibérico-Schinken Altanza 80 g</p><p class="text-xs text-neutral-500">Karton à 12 · zuletzt 3 Kt.</p><p class="jf text-xl font-bold text-[#A17001] mt-2">CHF 112.92</p><button class="bg-[#1a1a1a] text-white h-10 px-6 mt-3 jf uppercase tracking-wider text-xs">+ Karton</button></article>
+        <article class="text-center"><img src="{{P2902}}" class="h-40 mx-auto object-contain"><p class="font-semibold mt-3">Gefrusitos Grefutubo 95 g</p><p class="text-xs text-neutral-500">Karton à 12 · zuletzt 2 Kt.</p><p class="jf text-xl font-bold text-[#A17001] mt-2">CHF 40.92</p><button class="bg-[#1a1a1a] text-white h-10 px-6 mt-3 jf uppercase tracking-wider text-xs">+ Karton</button></article>
+      </div>
+    </section>
+    <section>
+      <div class="flex items-center gap-4 mb-6"><span class="h-px flex-1 bg-[#A17001]/40"></span><h2 class="jf text-xl uppercase tracking-[.25em]">Sortiment</h2><span class="h-px flex-1 bg-[#A17001]/40"></span></div>
+      <div class="grid md:grid-cols-3 gap-x-12 gap-y-3 text-sm">
+        <a class="flex items-baseline"><span class="jf uppercase tracking-wider">Weihnachten</span><span class="leader"></span><span class="text-[#A17001]">42</span></a>
+        <a class="flex items-baseline"><span class="jf uppercase tracking-wider">Vorrat</span><span class="leader"></span><span class="text-[#A17001]">118</span></a>
+        <a class="flex items-baseline"><span class="jf uppercase tracking-wider">Schinken, Wurst & Käse</span><span class="leader"></span><span class="text-[#A17001]">64</span></a>
+        <a class="flex items-baseline"><span class="jf uppercase tracking-wider">Süsses & Frühstück</span><span class="leader"></span><span class="text-[#A17001]">57</span></a>
+        <a class="flex items-baseline"><span class="jf uppercase tracking-wider">Haushalt & Drogerie</span><span class="leader"></span><span class="text-[#A17001]">23</span></a>
+        <a class="flex items-baseline"><span class="jf uppercase tracking-wider">Zum Kochen</span><span class="leader"></span><span class="text-[#A17001]">31</span></a>
+      </div>
+    </section>
+  </main>
+<footer class="max-w-6xl mx-auto px-6"><div class="border-t border-[#A17001] pt-1"><div class="border-t border-[#A17001]/40 py-10 grid grid-cols-2 md:grid-cols-[1.3fr_1fr_1fr_1fr_1fr] gap-8 text-sm"><div><img src="{{LOGO}}" class="h-14"><p class="text-xs text-neutral-500 mt-3">Spanische Spezialitäten für Gastronomie und Handel.</p></div><div><p class="jf font-semibold uppercase tracking-wider text-xs text-[#A17001] mb-3">Bestellen</p><ul class="space-y-2 text-neutral-600"><li>Sortiment</li><li>Nachbestellung</li><li>Meine Bestellungen</li><li>Rechnungen</li></ul></div>
+      <div><p class="jf font-semibold uppercase tracking-wider text-xs text-[#A17001] mb-3">Abholung</p><ul class="space-y-2 text-neutral-600"><li>Iberoal GmbH</li><li>Zukunftstrasse 5</li><li>8600 Dübendorf</li><li>Bestellung bis 9:00 → gleicher Tag</li></ul></div>
+      <div><p class="jf font-semibold uppercase tracking-wider text-xs text-[#A17001] mb-3">Kontakt</p><ul class="space-y-2 text-neutral-600"><li>WhatsApp +41 78 405 06 59</li><li>info@iberoal.ch</li><li>Kundenkonto & Zugang</li></ul></div>
+      <div><p class="jf font-semibold uppercase tracking-wider text-xs text-[#A17001] mb-3">Iberoal</p><ul class="space-y-2 text-neutral-600"><li>Zum Laden (iberoal.ch)</li><li>Lieferbedingungen</li><li>AGB · Datenschutz</li><li>Deutsch · Español</li></ul></div></div></div><p class="text-center jf text-xs uppercase tracking-[.2em] text-neutral-400 pb-8">© 2026 Iberoal GmbH · Dübendorf</p></footer>
+</div>
+
+<script>
+const show=v=>{document.querySelectorAll('.v').forEach(e=>e.classList.toggle('on',e.id==='p'+v));document.querySelectorAll('.sw').forEach(b=>b.className='sw px-3 py-1 rounded '+(b.dataset.v===v?'bg-[#E0B23C] text-black font-semibold':'hover:bg-white/10'));history.replaceState(null,'','#'+v);scrollTo(0,0)};
+document.querySelectorAll('.sw').forEach(b=>b.onclick=()=>show(b.dataset.v));
+show((location.hash||'#a').slice(1));
+</script>
+</body>
+</html>
